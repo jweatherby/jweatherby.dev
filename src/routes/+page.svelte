@@ -80,19 +80,19 @@
         / paywall solution providing single access to articles through a shared-billing platform.
       </li> -->
       <li>
-        <a href="https://github.com/remry-ai/remry" target="_blank">Remry</a> A local,
-        structured notebook that your AI assistant writes to over MCP. Works with
-        Claude today.
+        <a href="https://github.com/remry-ai/remry" target="_blank">Remry</a> Local AI
+        memory you can browse and manage. Agent agnostic, but works best with Claude.
       </li>
       <li>
-        <a href="https://isitbusy.today" target="_blank">Is It Busy?</a> An AI
-        native app that aggregates multiple sources of information to present a
-        city&apos;s busyness on any given day -
+        <a href="https://tendee.co" target="_blank"><s>Tendee</s></a> - A versatile
+        scheduling app with an emphasis on recurring events for sports teams -
         <button disabled class="secondary deprecated">shut down</button>
       </li>
       <li>
-        <a href="https://tendee.co" target="_blank">Tendee</a> - A versatile scheduling
-        app with an emphasis on recurring events for sports teams
+        <a href="https://isitbusy.today" target="_blank"><s>Is It Busy?</s></a> An AI
+        native app that aggregates multiple sources of information to present a
+        city&apos;s busyness on any given day -
+        <button disabled class="secondary deprecated">shut down</button>
       </li>
       <li>
         <a href="https://www.notion.com/@jweatherby" target="_blank"

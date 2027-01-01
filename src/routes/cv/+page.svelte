@@ -363,7 +363,6 @@
     padding-top: 2rem;
   }
   #cv-wrapper {
-    border-radius: 8px;
     padding: 24px 12px;
     margin-top: 24px;
     height: 100%;

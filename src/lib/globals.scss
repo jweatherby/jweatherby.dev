@@ -20,6 +20,31 @@
   }
 }
 
+// Two selectors, so this wins over Pico's own [data-theme="dark"] rule.
+:root[data-theme="dark"] {
+  --pico-background-color: #121519;
+}
+
+// Pico has one radius for everything. Cards and buttons get their own, and the
+// contents of a card go back to Pico's default so inputs and code don't inherit it.
+:where(article) > * {
+  --pico-border-radius: 0.25rem;
+}
+
+article,
+article > header,
+article > footer {
+  --pico-border-radius: 14px;
+}
+
+button,
+[type="submit"],
+[type="button"],
+[type="reset"],
+[role="button"] {
+  --pico-border-radius: 10px;
+}
+
 @media print {
   .no-print,
   .no-print * {

@@ -44,7 +44,18 @@
 <nav class="container no-print">
   <ul>
     <li>
-      <h1><a href={resolve("/")}>&lt;jw.dev /&gt;</a></h1>
+      <h1>
+        <a class="brand" href={resolve("/")}>
+          <img
+            class="logo"
+            src="/favicon.svg"
+            alt="jw.dev"
+            width="40"
+            height="40"
+          />
+          Jamie Weatherby
+        </a>
+      </h1>
     </li>
   </ul>
   <ul>
@@ -66,6 +77,23 @@
   }
   h1 {
     margin: 0 0;
+    // Keeps the header at its usual height, with the name level with Contact.
+    padding-bottom: 5.5px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--pico-contrast);
+    font-size: 1.25rem;
+    white-space: nowrap;
+  }
+  // The artwork fills about 63% of the tile, so 40px draws it at 25px.
+  .logo {
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin-block: -4px;
   }
   @media print {
     .no-print,

@@ -23,6 +23,11 @@ export interface SubstackPost {
 
 // New posts, written on Substack. Add a line for each one to list it on the home page.
 export const SUBSTACK_POSTS: readonly SubstackPost[] = [
+  {
+    title: "Notes that scale",
+    path: "/p/the-principles-remry-applies-from",
+    dateCreated: new Date("2026-11-04T13:03:33Z"),
+  },
   { title: "Why I built Remry", path: "/p/why-i-built-remry", dateCreated: new Date("2026-10-27T13:00:00Z") },
 ];
 
